@@ -1,0 +1,512 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="65bd71144e">
+  <diagram id="JuHNbCz5WLkWiwIK0CFQ" name="Azure Retail Architecture">
+    <mxGraphModel dx="519" dy="643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SywIMLldWMQNtA0nuHgG-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffffff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="600" width="530" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontStyle=1;fontSize=21;fontColor=#172b45;" value="Azure Retail Inventory &amp;amp; Order Processing" vertex="1">
+          <mxGeometry height="30" width="502" x="24" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f6faff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="40" width="215" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f6faff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="40" width="215" x="310" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontColor=#172b45;" value="Clients" vertex="1">
+          <mxGeometry height="30" width="60" x="97.5" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontColor=#172b45;" value="GitHub Actions" vertex="1">
+          <mxGeometry height="30" width="100" x="365" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-8" parent="1" style="verticalLabelPosition=bottom;aspect=fixed;html=1;shape=mxgraph.salesforce.personalization;fillColor=none;strokeColor=none;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" x="57.5" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-9" parent="1" style="dashed=0;outlineConnect=0;html=1;align=center;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;shape=mxgraph.webicons.github;gradientColor=#DFDEDE;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="330" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffffff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="380" width="495" x="30" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Azure Subscription" vertex="1">
+          <mxGeometry height="30" width="115" x="42.5" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f7faff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="157" width="452.5" x="47.5" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Virtual Network" vertex="1">
+          <mxGeometry height="30" width="100" x="57.5" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="aks-subnet" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#64748b;fillColor=none;fontColor=#172b45;fontSize=12;dashed=1;dashPattern=5 4;" vertex="1" parent="1">
+          <mxGeometry x="52" y="199" width="443" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#eef5ff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="110" width="432.5" x="57.5" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="AKS Cluster&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="90" x="62.5" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="30" width="90" x="82.5" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="API Service&amp;nbsp;&lt;div&gt;— FastAPI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="148.75" x="53.75" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="35.82" width="100" x="338.75" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Event Worker — Python" vertex="1">
+          <mxGeometry height="30" width="100" x="338.75" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f2faef;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="30" width="107.5" x="202.5" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="KEDA / HPA" vertex="1">
+          <mxGeometry height="30" width="60" x="224" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Managed Azure Services" vertex="1">
+          <mxGeometry height="30" width="155" x="41.25" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-25" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/analytics/Event_Hubs.svg;points=[[0.5,0.003,0],[0.5,0.997,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.985,0.994,0],[0.015,0.994,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="35.82" width="40" x="62.5" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Event Hubs" vertex="1">
+          <mxGeometry height="30" width="82.5" x="41.25" y="415.82" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-27" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/databases/SQL_Database.svg;points=[[0.5,0.003,0],[0.502,0.998,0],[0,0.499,0],[1,0.499,0],[0.976,0.093,0],[0.983,0.9,0],[0.017,0.9,0],[0.014,0.103,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="35.82" width="26.87" x="273.75" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Azure SQL Database" vertex="1">
+          <mxGeometry height="30" width="116" x="229" y="415.82" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-29" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/BlobBlock.svg;points=[[0.5,0,0],[0.499,0.994,0],[0,0.496,0],[1,0.496,0],[0.985,0.006,0],[0.987,0.985,0],[0.013,0.985,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="35.82" width="42.64" x="427.43" y="376.18" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Blob Storage" vertex="1">
+          <mxGeometry height="30" width="82.5" x="405.07" y="415.82" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-31" parent="1" style="image;aspect=fixed;html=1;image=img/lib/azure2/containers/Container_Registries.svg;" value="" vertex="1">
+          <mxGeometry height="46.42" width="40" x="62.49999999999999" y="453.58000000000004" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Azure Container Registry" vertex="1">
+          <mxGeometry height="22" width="125" x="20" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-33" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/security/Key_Vaults.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.855,0.145,0],[0.865,0.845,0],[0.135,0.845,0],[0.148,0.143,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="267.18" y="453.58000000000004" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Key Vault" vertex="1">
+          <mxGeometry height="30" width="60" x="257.18" y="493.58" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-35" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/management_governance/Monitor.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.87,0.163,0],[0.837,0.87,0],[0.163,0.87,0],[0.153,0.14,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="42.64" width="42.64" x="425" y="445.82000000000005" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Azure Monitor" vertex="1">
+          <mxGeometry height="30" width="82.5" x="407.5" y="488.46" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#faf4fe;strokeColor=#8ca4be;" value="" vertex="1">
+          <mxGeometry height="60" width="462.5" x="47.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="SywIMLldWMQNtA0nuHgG-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#172b45;" value="Microsoft Entra ID" vertex="1">
+          <mxGeometry height="30" width="238.75" x="168.75" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Proposed Architecture — v0.1" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#46617d;fontSize=12;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="24" y="49" width="502" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="subnet-label" value="Proposed AKS node subnet" style="text;html=0;whiteSpace=wrap;align=right;verticalAlign=middle;fontColor=#64748b;fontSize=10;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="289" y="194" width="192" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="" edge="1" parent="1" source="SywIMLldWMQNtA0nuHgG-4" target="SywIMLldWMQNtA0nuHgG-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=0.693;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="169" y="246" />
+              <mxPoint x="127.5" y="246" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D1-badge" value="D1" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="157" y="177" width="24" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D3" value="" edge="1" parent="1" source="SywIMLldWMQNtA0nuHgG-25" target="SywIMLldWMQNtA0nuHgG-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.42;entryX=0.2325;entryY=1;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="127" y="372" />
+              <mxPoint x="362" y="372" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D3-badge" value="D3" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="169" y="364" width="24" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D4" value="" edge="1" parent="1" source="SywIMLldWMQNtA0nuHgG-19" target="SywIMLldWMQNtA0nuHgG-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=0.6125;exitY=1;entryX=1;entryY=0.25;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="389" />
+              <mxPoint x="300.62" y="389" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D4-badge" value="D4" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="367" y="381" width="24" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D5" value="" edge="1" parent="1" source="SywIMLldWMQNtA0nuHgG-19" target="SywIMLldWMQNtA0nuHgG-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.55;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="449" y="342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D5-badge" value="D5" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="437" y="334" width="24" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D6" value="" edge="1" parent="1" source="SywIMLldWMQNtA0nuHgG-17" target="SywIMLldWMQNtA0nuHgG-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.56;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="187" y="275" />
+              <mxPoint x="187" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6-badge" value="D6" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="212" y="392" width="24" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="data-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#f7faff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="10" y="622" width="530" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="data-title" value="Flow legend · application data (blue)" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#075ead;fontSize=14;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="633" width="487" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="D1-legend" value="D1   HTTPS via AKS ingress (proposed)" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="655" width="485" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D2-legend" value="D2   Publish order events via the SQL outbox (see ADR 0003 below)" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="671" width="485" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D3-legend" value="D3   Deliver order events · worker reads Event Hubs" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="687" width="485" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D4-legend" value="D4   Reserve stock and save order result in one SQL transaction" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="703" width="485" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D5-legend" value="D5   Save checkpoint after commit or after recording an invalid event" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="719" width="485" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="D6-legend" value="D6   Create pending order and outbox record · read order status / stock" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="26" y="735" width="485" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="558" y="10" width="780" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-title" value="Identity and access" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#7b359d;fontSize=15;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="19" width="742" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-source-0" value="AKS API / Worker" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#7b359d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="43" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-target-0" value="Microsoft Entra ID" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#7b359d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="43" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-edge-0" value="" edge="1" parent="1" source="identity-source-0" target="identity-target-0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#7b359d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-action-0" value="Workload Identity · federated token exchange" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#7b359d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="41" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-source-1" value="AKS API / Worker" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#7b359d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="79" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-target-1" value="Azure Key Vault" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#7b359d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="79" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-edge-1" value="" edge="1" parent="1" source="identity-source-1" target="identity-target-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#7b359d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-action-1" value="Retrieve authorized secrets · Azure RBAC" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#7b359d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="77" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-source-2" value="AKS workloads / KEDA" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#7b359d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="115" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-target-2" value="Event Hubs / SQL / Blob" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#7b359d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="115" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-edge-2" value="" edge="1" parent="1" source="identity-source-2" target="identity-target-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#7b359d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-action-2" value="Scoped Entra access as required" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#7b359d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="113" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="558" y="166" width="780" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-title" value="CI/CD and image delivery" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#a04710;fontSize=15;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="175" width="742" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-source-0" value="GitHub Actions" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="199" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-target-0" value="Microsoft Entra ID" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="199" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-edge-0" value="" edge="1" parent="1" source="delivery-source-0" target="delivery-target-0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#a04710;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-action-0" value="OIDC federation · short-lived Azure token" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#a04710;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="197" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-source-1" value="GitHub Actions" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="235" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-target-1" value="Azure Container Registry" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="235" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-edge-1" value="" edge="1" parent="1" source="delivery-source-1" target="delivery-target-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#a04710;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-action-1" value="Build / test · push application images" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#a04710;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="233" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-source-2" value="GitHub Actions" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="271" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-target-2" value="AKS API server" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="271" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-edge-2" value="" edge="1" parent="1" source="delivery-source-2" target="delivery-target-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#a04710;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-action-2" value="Apply Kubernetes manifests · scoped deploy access" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#a04710;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="269" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-source-3" value="AKS kubelet" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="307" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-target-3" value="Azure Container Registry" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#a04710;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="307" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-edge-3" value="" edge="1" parent="1" source="delivery-source-3" target="delivery-target-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#a04710;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery-action-3" value="Pull images · kubelet managed identity" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#a04710;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="305" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="558" y="358" width="780" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-title" value="Monitoring and alerting" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#08736d;fontSize=15;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="367" width="742" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-source-0" value="AKS API / Worker" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="391" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-target-0" value="Azure Monitor" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="391" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-edge-0" value="" edge="1" parent="1" source="monitor-source-0" target="monitor-target-0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#08736d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-action-0" value="Application telemetry · logs, metrics and traces" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#08736d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="389" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-source-1" value="AKS / Azure services" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="427" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-target-1" value="Azure Monitor" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="427" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-edge-1" value="" edge="1" parent="1" source="monitor-source-1" target="monitor-target-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#08736d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-action-1" value="Platform metrics and diagnostics" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#08736d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="425" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-source-2" value="Azure Monitor" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="463" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-target-2" value="Action Group" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="463" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-edge-2" value="" edge="1" parent="1" source="monitor-source-2" target="monitor-target-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#08736d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-action-2" value="Alert rules notify operators" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#08736d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="461" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="558" y="514" width="780" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-title" value="Pod scaling" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#347033;fontSize=15;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="523" width="742" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-source-0" value="API workload" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="547" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-target-0" value="API HPA" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="547" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-edge-0" value="" edge="1" parent="1" source="scale-source-0" target="scale-target-0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#347033;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-action-0" value="CPU metrics feed replica decisions" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#347033;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="545" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-source-1" value="API HPA" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="583" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-target-1" value="API workload" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="583" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-edge-1" value="" edge="1" parent="1" source="scale-source-1" target="scale-target-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#347033;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-action-1" value="Adjust API replica count" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#347033;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="581" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-source-2" value="Event Hubs / Blob" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="619" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-target-2" value="KEDA Event Hubs scaler" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="619" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-edge-2" value="" edge="1" parent="1" source="scale-source-2" target="scale-target-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#347033;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-action-2" value="Offsets and checkpoints inform consumer lag" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#347033;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="617" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-source-3" value="KEDA Event Hubs scaler" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="655" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-target-3" value="KEDA-managed HPA" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="655" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-edge-3" value="" edge="1" parent="1" source="scale-source-3" target="scale-target-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#347033;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-action-3" value="Expose consumer lag as an external metric" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#347033;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="653" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-source-4" value="KEDA-managed HPA" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="691" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-target-4" value="Event Worker" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#347033;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="691" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-edge-4" value="" edge="1" parent="1" source="scale-source-4" target="scale-target-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#347033;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scale-action-4" value="Adjust worker replica count" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#347033;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="689" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="network-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#64748b;fillColor=#f8fafc;fontColor=#172b45;fontSize=12;dashed=1;dashPattern=5 4;" vertex="1" parent="1">
+          <mxGeometry x="558" y="742" width="780" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="network-title" value="Proposed network design" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#64748b;fontSize=14;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="749" width="742" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="network-detail" value="Dashed gray = proposed network boundary / design. HTTPS ingress is proposed.&#10;Dev PaaS access: restricted public endpoints (ADR 0001)." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#172b45;fontSize=12;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="771" width="742" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="558" y="782" width="780" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-title" value="D2  Order acceptance and publishing · ADR 0003" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#075ead;fontSize=15;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="791" width="742" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-source-0" value="API Service" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="815" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-target-0" value="Azure SQL / outbox" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="815" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-edge-0" value="" edge="1" parent="1" source="adr3-source-0" target="adr3-target-0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-action-0" value="Save Pending order and event in one transaction" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#075ead;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="813" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-source-1" value="Outbox publisher" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="851" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-target-1" value="Azure SQL / outbox" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="851" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-edge-1" value="" edge="1" parent="1" source="adr3-source-1" target="adr3-target-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-action-1" value="Read unpublished events" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#075ead;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="849" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-source-2" value="Outbox publisher" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="887" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-target-2" value="Event Hubs" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="887" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-edge-2" value="" edge="1" parent="1" source="adr3-source-2" target="adr3-target-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-action-2" value="Publish order event · retry if publishing fails" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#075ead;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="885" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-source-3" value="API Service" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="923" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-target-3" value="Clients" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#075ead;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="923" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-edge-3" value="" edge="1" parent="1" source="adr3-source-3" target="adr3-target-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#075ead;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr3-action-3" value="202 + orderId after commit · GET returns status" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#075ead;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="921" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-panel" value="" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#c9d7e5;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="558" y="972" width="780" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-title" value="Worker failure handling · ADR 0004" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#08736d;fontSize=15;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="981" width="742" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-source-0" value="Temporary failure" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="1005" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-target-0" value="Retry / partition pause" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="1005" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-edge-0" value="" edge="1" parent="1" source="adr4-source-0" target="adr4-target-0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#08736d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-action-0" value="Retry with increasing delay · pause partition on exhaustion" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#08736d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="1003" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-source-1" value="Paused partition" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="1041" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-target-1" value="Azure Monitor" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="1041" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-edge-1" value="" edge="1" parent="1" source="adr4-source-1" target="adr4-target-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#08736d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-action-1" value="Raise alert · keep previous checkpoint" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#08736d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="1039" width="346" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-source-2" value="Invalid event" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="574" y="1077" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-target-2" value="Failure record" style="rounded=1;arcSize=10;html=0;whiteSpace=wrap;strokeColor=#08736d;fillColor=#ffffff;fontColor=#172b45;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1136" y="1077" width="186" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-edge-2" value="" edge="1" parent="1" source="adr4-source-2" target="adr4-target-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#08736d;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adr4-action-2" value="Store event and error before checkpointing" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#08736d;fontSize=11;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="774" y="1075" width="346" height="15" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
