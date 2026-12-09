@@ -84,7 +84,7 @@ External documentation, tools, and other references used during the project will
 
 ## Run the local prototype
 
-[Watch the Week 2 demo](https://github.com/2by-cloud/azure-aks-inventory-order-processing/releases/tag/week-2-demo)
+[Watch the Week 2 demo](https://github.com/2by-cloud/azure-aks-inventory-order-processing/releases/tag/demo_video)
 
 From a clean checkout, start the API:
 
