@@ -74,3 +74,7 @@ planout
 
 # Local logs
 *.log
+
+# Local prototype database
+/orders-dev.db
+/orders-dev.db-*
