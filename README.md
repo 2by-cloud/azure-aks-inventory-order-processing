@@ -81,3 +81,37 @@ External documentation, tools, and other references used during the project will
 ## Status
 
 **In progress.** Planned components and technologies may change as the project develops.
+
+## Run the local prototype
+
+From a clean checkout, start the API:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m uvicorn main:app
+```
+
+In a second terminal, from the repository root, initialize the sample stock:
+
+```sh
+.venv/bin/python worker.py --seed-demo-stock
+```
+
+A fresh local database starts with one unit of product `P-001`. In the FastAPI
+docs at `http://127.0.0.1:8000/docs`, submit `POST /orders` with
+`{"product_id":"P-001","quantity":1}`. The API returns HTTP 202 and an order ID
+with status `Pending`.
+
+Process the order locally, replacing `ORDER_ID` with the returned ID:
+
+```sh
+.venv/bin/python worker.py --order-id ORDER_ID
+```
+
+Use `GET /orders/{order_id}` to verify `Reserved`. Submit and process a second
+order for the same product to verify `OutOfStock`. Processing the first order
+again returns its existing status without deducting stock a second time.
+
+The worker processes SQLite outbox events by order ID. Run it manually for
+each order. The seed command preserves any stock already in the local database.
