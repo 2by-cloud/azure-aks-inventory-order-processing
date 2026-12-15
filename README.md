@@ -4,6 +4,16 @@ An eight-week solo engineering project to design and build an Azure prototype fo
 
 **This is a working prototype, not a production-ready system.** All project data will be synthetic. The design and implementation are my own work; external references will be credited in this repository.
 
+## Week 3 demo
+
+[Try the live demo](https://2by-cloud.github.io/azure-aks-inventory-order-processing/) · [Download the demo video (MP4)](https://github.com/2by-cloud/azure-aks-inventory-order-processing/releases/download/week-3-demo/week-3-demo.mp4) · [Test results](docs/week-3.md)
+
+Select **Run last-item test** to queue two orders for one remaining unit. The worker processes them in sequence. One order is reserved and the other is marked out of stock. Try adding stock and replaying the same delivery to see how duplicate events are handled.
+
+The demo runs Python and SQLite in your browser. Refresh the page to reset the data.
+
+[![Two orders for one unit of P-001. One reserved, one out of stock, zero units left.](docs/week-3-reservations.png)](https://2by-cloud.github.io/azure-aks-inventory-order-processing/)
+
 ## The challenge
 
 Stores, warehouses, and online shops send inventory updates that may arrive late or more than once. When several customers try to order the last available item at the same time, the system must prevent overselling and keep stock records accurate.
@@ -117,3 +127,14 @@ again returns its existing status without deducting stock a second time.
 
 The worker processes SQLite outbox events by order ID. Run it manually for
 each order. The seed command preserves any stock already in the local database.
+
+## Week 3 — Inventory updates and reservations
+
+See [Week 3 notes](docs/week-3.md) for request examples, design decisions and
+local evidence. With the virtual environment above, run the integration tests
+and isolated demo from the repository root:
+
+```sh
+.venv/bin/python -m unittest -v
+.venv/bin/python test_week3.py
+```

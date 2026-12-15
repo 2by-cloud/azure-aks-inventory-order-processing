@@ -25,6 +25,8 @@ def process_order(db, order_id):
         product_id, quantity, status = order
         if status != "Pending":
             return status
+        if type(quantity) is not int or quantity <= 0:
+            raise ValueError("Invalid stored order quantity")
 
         if db.execute(
             "SELECT 1 FROM inventory WHERE product_id = ?", (product_id,)
