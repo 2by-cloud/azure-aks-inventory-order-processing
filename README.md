@@ -117,3 +117,14 @@ again returns its existing status without deducting stock a second time.
 
 The worker processes SQLite outbox events by order ID. Run it manually for
 each order. The seed command preserves any stock already in the local database.
+
+## Week 3 — Inventory updates and reservations
+
+See [Week 3 notes](docs/week-3.md) for request examples, design decisions and
+local evidence. With the virtual environment above, run the integration tests
+and isolated demo from the repository root:
+
+```sh
+.venv/bin/python -m unittest -v
+.venv/bin/python test_week3.py
+```
