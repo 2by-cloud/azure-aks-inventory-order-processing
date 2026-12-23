@@ -58,7 +58,7 @@ jobs:
           connection.close()
           PY
           export WEEK4_SQL_CONNECTION_STRING="${MASTER_CONNECTION/DATABASE=master/DATABASE=week4_lab}"
-          python -m unittest -v week4.test_reservations
+          python -m unittest -v week4.test_reservations week4.test_azure_auth
           python -m week4.benchmark --orders 100 --workers 100 --repeats 3 | tee week4-results.ndjson
       - uses: actions/upload-artifact@v4
         if: always()

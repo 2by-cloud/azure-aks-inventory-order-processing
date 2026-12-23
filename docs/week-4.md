@@ -58,6 +58,10 @@ The measured P95 is the median of three separately calculated trial P95 values, 
 
 The first run's [failed synchronization test](https://github.com/2by-cloud/azure-aks-inventory-order-processing/actions/runs/51395475807) was retained in history; the second run validated the revised deterministic version-conflict test.
 
+## Azure SQL follow-up — pending live run
+
+An [Azure SQL validation runbook](../week4/azure-sql-runbook.md) and a passwordless Entra / Azure CLI connection mode have been added. The mode validates the cloud engine identity, enforces TLS certificate verification, and requires a dedicated lab database with RCSI. The four authentication helper tests exercise token packing, caching, safe errors and destination validation with synthetic data; they do not prove cloud sign-in. No Azure resource or live result has been created. The cloud evidence remains open.
+
 ## References
 
 - [SQL Server transaction locking and row versioning](https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide)

@@ -4,6 +4,10 @@ This lab adds a separate SQL Server / Azure SQL experiment. It does not replace 
 
 ## Run
 
+For actual Azure SQL Database, follow the [passwordless Azure SQL runbook](azure-sql-runbook.md). It uses the existing Azure CLI session and does not require a connection-string password.
+
+For the SQL Server container or other explicit connection-string mode:
+
 Install Microsoft ODBC Driver 18 and then:
 
 ```sh

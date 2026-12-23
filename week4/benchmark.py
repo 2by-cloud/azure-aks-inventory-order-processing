@@ -72,9 +72,12 @@ def main():
     initialize()
     with closing(connect()) as db:
         version = db.execute("SELECT CAST(SERVERPROPERTY('ProductVersion') AS varchar(128)), "
-                             "CAST(SERVERPROPERTY('Edition') AS varchar(128))").fetchone()
+                             "CAST(SERVERPROPERTY('Edition') AS varchar(128)), "
+                             "CAST(SERVERPROPERTY('EngineEdition') AS int), "
+                             "CAST(DATABASEPROPERTYEX(DB_NAME(), 'ServiceObjective') AS varchar(128))").fetchone()
         rcsi = db.execute("SELECT is_read_committed_snapshot_on FROM sys.databases WHERE database_id=DB_ID()").fetchone()[0]
     print(json.dumps({"environment": {"engine_version": version[0], "edition": version[1],
+                       "engine_edition": version[2], "service_objective": version[3],
                        "read_committed_snapshot": bool(rcsi), "python": platform.python_version(),
                        "platform": platform.platform()}, "configuration": vars(args)}), flush=True)
     for scenario in ("last_item", "hot_sku", "distributed"):

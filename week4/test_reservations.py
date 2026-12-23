@@ -26,7 +26,8 @@ class Helpers(unittest.TestCase):
             validate({1: 3}, {1: 3}, [(0, 1, 2, "Pending")])
 
 
-@unittest.skipUnless(os.environ.get("WEEK4_SQL_CONNECTION_STRING"), "SQL engine not configured")
+@unittest.skipUnless(os.environ.get("WEEK4_SQL_CONNECTION_STRING") or
+                     os.environ.get("WEEK4_AZURE_SQL_SERVER"), "SQL engine not configured")
 class SQLIntegration(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

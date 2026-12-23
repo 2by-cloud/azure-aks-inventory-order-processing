@@ -49,11 +49,22 @@ class RetryExhausted(Exception):
 
 def connect():
     import pyodbc
-    connection = pyodbc.connect(os.environ["WEEK4_SQL_CONNECTION_STRING"], autocommit=False, timeout=15)
+    azure_server = os.environ.get("WEEK4_AZURE_SQL_SERVER")
+    if azure_server:
+        if os.environ.get("WEEK4_SQL_CONNECTION_STRING"):
+            raise ValueError("Choose exactly one SQL connection mode")
+        from week4.azure_auth import connection_string, access_token_attribute
+        connection = pyodbc.connect(connection_string(azure_server),
+                                    attrs_before=access_token_attribute(), autocommit=False, timeout=30)
+    else:
+        connection = pyodbc.connect(os.environ["WEEK4_SQL_CONNECTION_STRING"], autocommit=False, timeout=15)
     try:
         cur = connection.cursor()
-        if cur.execute("SELECT DB_NAME()").fetchone()[0].lower() != "week4_lab":
+        name, engine = cur.execute("SELECT DB_NAME(), CAST(SERVERPROPERTY('EngineEdition') AS int)").fetchone()
+        if name.lower() != "week4_lab":
             raise ValueError("Use a dedicated database named week4_lab")
+        if azure_server and engine != 5:
+            raise ValueError("Azure mode requires Azure SQL Database (EngineEdition 5)")
         cur.execute("SET XACT_ABORT ON; SET LOCK_TIMEOUT 5000; SET TRANSACTION ISOLATION LEVEL READ COMMITTED; SET NOCOUNT OFF;")
         connection.commit()
         return connection
@@ -64,6 +75,10 @@ def connect():
 
 def initialize():
     with closing(connect()) as db:
+        if os.environ.get("WEEK4_AZURE_SQL_SERVER"):
+            rcsi = db.execute("SELECT is_read_committed_snapshot_on FROM sys.databases WHERE database_id=DB_ID()").fetchone()[0]
+            if not rcsi:
+                raise ValueError("Enable READ_COMMITTED_SNAPSHOT on the dedicated lab database before comparing workloads")
         db.execute(DDL)
         db.commit()
 
