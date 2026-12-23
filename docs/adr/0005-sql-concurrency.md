@@ -1,6 +1,6 @@
 # ADR 0005 — SQL reservation concurrency
 
-**Status:** Proposed (SQL Server lab validated; Azure SQL validation pending)
+**Status:** Proposed (SQL Server and Azure SQL Database lab validated; owner review pending)
 
 ## Context
 
@@ -16,7 +16,7 @@ All three serialize duplicate processing of the same order, persist the result a
 
 ## Decision
 
-Keep the atomic conditional update as the provisional default for a single-SKU order. The SQL Server lab compared all three strategies: the atomic update gave the highest median reservation throughput under the tested workloads, all strategies preserved stock, and optimistic concurrency incurred more retries. Keep the final Azure deployment choice open until testing on the intended Azure SQL tier. More complex multi-line reservations are outside this experiment. Do not select a performance winner from SQLite measurements.
+Keep the atomic conditional update as the provisional default for a single-SKU order. The SQL Server lab compared all three strategies: the atomic update gave the highest median reservation throughput under the tested workloads, all strategies preserved stock, and optimistic concurrency incurred more retries. The Azure SQL serverless run confirms the invariant, with atomic leading median throughput for last-item and hot-SKU workloads. Pessimistic led for distributed SKUs (23.48 versus 21.85 orders/s for atomic). Optimistic incurred 4,074 version-conflict retries; pessimistic incurred 65 lock-error retries; atomic incurred neither in the benchmark. These are three short repetitions per scenario, not production capacity evidence. Retain the simple invariant-preserving approach for the prototype, and revisit for multi-record invariants and the eventual deployment tier. More complex multi-line reservations are outside this experiment. Do not select a performance winner from SQLite measurements.
 
 ## Trade-offs
 
@@ -24,4 +24,4 @@ Optimistic concurrency can waste work at high conflict rates. Pessimistic concur
 
 ## Validation
 
-See [Week 4 lab](../week-4.md). The Azure SQL service tier, actual network latency, resource limits and cloud workload are to be evaluated when Azure access and the deployment budget are available.
+See [Week 4 lab](../week-4.md). The Azure SQL Database run on 23 December 2026 used General Purpose serverless (GP_S_Gen5_2), RCSI, 100 concurrent client threads and 27 batches; all 11 tests and all stock-integrity checks passed. Both raw datasets and the service/network limitations are linked in the report. Longer sustained-load tests and application integration remain open.

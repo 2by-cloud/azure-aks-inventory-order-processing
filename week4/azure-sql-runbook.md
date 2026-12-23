@@ -1,4 +1,4 @@
-# Azure SQL Database validation (pending live execution)
+# Azure SQL Database validation
 
 Use the same lab on a dedicated, disposable Azure SQL Database, not a production database. The SQL Server container results in `docs/week-4-results.ndjson` are separate evidence and must not be relabeled as Azure SQL.
 
@@ -34,6 +34,10 @@ set -o pipefail
 ```
 
 The Python driver uses Azure CLI's short-lived Entra access token in memory and requires TLS certificate validation. It does not print or persist the token. Do not enable driver tracing or CLI debug logging for this experiment. Keep subscription IDs, server names and credentials out of the committed evidence.
+
+## Validated run (23 December 2026)
+
+The identical workload ran successfully using an ephemeral Azure Cloud Shell session with no storage account, an Entra-only Azure SQL Database in Sweden Central, and the Azure free offer (GP_S_Gen5_2, auto-pause on free limit exhaustion). A temporary single-client-IP firewall rule was removed after both tests and benchmark, and the remaining firewall rule count was verified as zero. Check free-limit configuration before and after each run; do not enable paid continuation. The report and raw data are in [Week 4](../docs/week-4.md). The measured results apply to this short lab only.
 
 ## Acceptance and evidence
 
