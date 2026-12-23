@@ -138,3 +138,7 @@ and isolated demo from the repository root:
 .venv/bin/python -m unittest -v
 .venv/bin/python test_week3.py
 ```
+
+## Week 4 — SQL concurrency comparison
+
+The isolated [SQL reservation lab](week4/README.md) compares atomic, optimistic and pessimistic reservations. See the [experiment design and evidence](docs/week-4.md) and [ADR 0005](docs/adr/0005-sql-concurrency.md). The Week 3 local demo remains unchanged. Azure SQL deployment and validation are still pending.
