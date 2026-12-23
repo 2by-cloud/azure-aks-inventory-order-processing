@@ -2,7 +2,6 @@
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 import os
-import threading
 import unittest
 
 from week4.benchmark import percentile
@@ -75,20 +74,25 @@ class SQLIntegration(unittest.TestCase):
                 self.assertEqual(snapshot(run_id)[0], {1: 1})
 
     def test_deterministic_stale_version(self):
-        # Both sessions read the same version before attempting their updates.
-        run_id = new_run({1: 2}, [(1, 1)] * 2)
-        barrier = threading.Barrier(2, timeout=15)
+        # Force a real intervening write from a second connection after the
+        # optimistic read. RCSI lets the first session read without a stock lock.
+        run_id = new_run({1: 2}, [(1, 1)])
 
         def after_read(attempt):
             if attempt == 1:
-                barrier.wait()
+                with closing(connect()) as other:
+                    other.execute(
+                        "UPDATE dbo.Week4Inventory SET stock=stock "
+                        "WHERE run_id=CAST(? AS varchar(36)) AND product_id=1", run_id)
+                    other.commit()
 
-        with ThreadPoolExecutor(2) as pool:
-            results = list(pool.map(lambda i: self.run_order(
-                run_id, i, "optimistic", after_read=after_read), range(2)))
-        self.assertEqual([r.status for r in results], ["Reserved", "Reserved"])
-        self.assertGreaterEqual(sum(r.conflicts for r in results), 1)
+        result = self.run_order(run_id, 0, "optimistic", after_read=after_read)
+        self.assertEqual(result.status, "Reserved")
+        self.assertEqual(result.conflicts, 1)
+        self.assertEqual(result.attempts, 2)
+        self.assertEqual(snapshot(run_id)[0], {1: 1})
         validate({1: 2}, *snapshot(run_id))
+
 
 
 if __name__ == "__main__":

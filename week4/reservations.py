@@ -100,7 +100,7 @@ def reserve(db, run_id, order_id, strategy, *, max_attempts=30,
             # Serialize replays of the same order, independent of stock strategy.
             order = cur.execute(
                 """SELECT product_id, quantity, status FROM dbo.Week4Orders
-                   WITH (UPDLOCK, ROWLOCK) WHERE run_id=? AND order_id=?""",
+                   WITH (UPDLOCK, ROWLOCK, FORCESEEK) WHERE run_id=CAST(? AS varchar(36)) AND order_id=?""",
                 run_id, order_id,
             ).fetchone()
             if order is None:
@@ -111,14 +111,14 @@ def reserve(db, run_id, order_id, strategy, *, max_attempts=30,
                 return Result(previous, attempt, conflicts, lock_errors, True)
             if strategy == "atomic":
                 cur.execute("""UPDATE dbo.Week4Inventory SET stock=stock-?
-                               WHERE run_id=? AND product_id=? AND stock>=?""",
+                               WHERE run_id=CAST(? AS varchar(36)) AND product_id=? AND stock>=?""",
                             quantity, run_id, product, quantity)
                 changed = cur.rowcount
             else:
-                hint = " WITH (UPDLOCK, ROWLOCK)" if strategy == "pessimistic" else ""
+                hint = " WITH (UPDLOCK, ROWLOCK, FORCESEEK)" if strategy == "pessimistic" else ""
                 row = cur.execute(
                     "SELECT stock, version FROM dbo.Week4Inventory" + hint +
-                    " WHERE run_id=? AND product_id=?", run_id, product,
+                    " WHERE run_id=CAST(? AS varchar(36)) AND product_id=?", run_id, product,
                 ).fetchone()
                 if row is None:
                     raise ValueError("Missing inventory")
@@ -129,14 +129,14 @@ def reserve(db, run_id, order_id, strategy, *, max_attempts=30,
                     changed = 0
                 elif strategy == "optimistic":
                     cur.execute("""UPDATE dbo.Week4Inventory SET stock=stock-?
-                                   WHERE run_id=? AND product_id=? AND version=? AND stock>=?""",
+                                   WHERE run_id=CAST(? AS varchar(36)) AND product_id=? AND version=? AND stock>=?""",
                                 quantity, run_id, product, bytes(version), quantity)
                     changed = cur.rowcount
                     if changed == 0:
                         raise Conflict()
                 else:
                     cur.execute("""UPDATE dbo.Week4Inventory SET stock=stock-?
-                                   WHERE run_id=? AND product_id=? AND stock>=?""",
+                                   WHERE run_id=CAST(? AS varchar(36)) AND product_id=? AND stock>=?""",
                                 quantity, run_id, product, quantity)
                     changed = cur.rowcount
                     if changed != 1:
@@ -146,7 +146,7 @@ def reserve(db, run_id, order_id, strategy, *, max_attempts=30,
             if after_stock:
                 after_stock()
             status = "Reserved" if changed == 1 else "OutOfStock"
-            cur.execute("UPDATE dbo.Week4Orders SET status=? WHERE run_id=? AND order_id=?",
+            cur.execute("UPDATE dbo.Week4Orders SET status=? WHERE run_id=CAST(? AS varchar(36)) AND order_id=?",
                         status, run_id, order_id)
             if cur.rowcount != 1:
                 raise RuntimeError("Order update failed")
@@ -169,9 +169,9 @@ def snapshot(run_id):
     with closing(connect()) as db:
         cur = db.cursor()
         stocks = dict((row[0], row[1]) for row in cur.execute(
-            "SELECT product_id,stock FROM dbo.Week4Inventory WHERE run_id=?", run_id))
+            "SELECT product_id,stock FROM dbo.Week4Inventory WHERE run_id=CAST(? AS varchar(36))", run_id))
         orders = [tuple(row) for row in cur.execute(
-            "SELECT order_id,product_id,quantity,status FROM dbo.Week4Orders WHERE run_id=?", run_id)]
+            "SELECT order_id,product_id,quantity,status FROM dbo.Week4Orders WHERE run_id=CAST(? AS varchar(36))", run_id)]
     return stocks, orders
 
 

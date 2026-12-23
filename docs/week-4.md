@@ -30,7 +30,7 @@ See [lab instructions](../week4/README.md). The engine tests need a database nam
 
 ## Evidence
 
-Local Python syntax and three pure helper tests passed. The six existing Week 3 loopback HTTP/SQLite tests also passed in a separate copy (Python 3.12.16; locally installed FastAPI/Pydantic/Uvicorn versions differ from the repository pins). Four engine-backed tests were skipped locally because no SQL engine was configured. Actual SQL outcomes and benchmark numbers are pending an engine run; no performance winner is claimed.
+Local Python syntax and three pure helper tests passed. The six existing Week 3 loopback HTTP/SQLite tests also passed in a separate copy (Python 3.12.16; locally installed FastAPI/Pydantic/Uvicorn versions differ from the repository pins). Four engine-backed tests were skipped locally because no SQL engine was configured. The first SQL Server run passed replay, last-item and rollback tests; the stale-version barrier timed out. The revised test uses a second connection to force an intervening write deterministically. Parameter casts and targeted index seeks avoid an implicit Unicode conversion and broad lock scans on the order lookup. The next run will verify the changes; no performance winner is claimed.
 
 The separate lab uses synthetic rows and does not change the Week 3 API, SQLite database or outbox. Azure SQL integration, deployment configuration and real cloud measurements remain open. No Azure resource has been created for this experiment.
 
