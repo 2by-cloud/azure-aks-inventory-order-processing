@@ -1,6 +1,6 @@
 # ADR 0005 — SQL reservation concurrency
 
-**Status:** Proposed (pending engine validation)
+**Status:** Proposed (SQL Server lab validated; Azure SQL validation pending)
 
 ## Context
 
@@ -16,7 +16,7 @@ All three serialize duplicate processing of the same order, persist the result a
 
 ## Decision
 
-Keep the atomic conditional update as the provisional default for a single-SKU order. Compare all three under the same hot-SKU and distributed workloads before selecting a strategy for the Azure deployment. More complex multi-line reservations are outside this experiment. Do not select a performance winner from SQLite measurements.
+Keep the atomic conditional update as the provisional default for a single-SKU order. The SQL Server lab compared all three strategies: the atomic update gave the highest median reservation throughput under the tested workloads, all strategies preserved stock, and optimistic concurrency incurred more retries. Keep the final Azure deployment choice open until testing on the intended Azure SQL tier. More complex multi-line reservations are outside this experiment. Do not select a performance winner from SQLite measurements.
 
 ## Trade-offs
 
