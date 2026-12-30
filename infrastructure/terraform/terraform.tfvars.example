@@ -1,0 +1,8 @@
+# Example identifiers are fictional. Copy to terraform.tfvars (ignored by Git).
+subscription_id             = "11111111-1111-4111-8111-111111111111"
+admin_group_object_ids      = ["22222222-2222-4222-8222-222222222222"]
+name_suffix                 = "demo1234"
+location                    = "swedencentral"
+allow_billable_deployment   = false
+private_registry            = false
+# kubernetes_version         = "REPLACE_WITH_SUPPORTED_VERSION"
