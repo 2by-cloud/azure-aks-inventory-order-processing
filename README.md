@@ -2,7 +2,7 @@
 
 An eight-week solo engineering project to design and build an Azure prototype for inventory updates and order processing in a fictional retail scenario.
 
-**This is a working prototype, not a production-ready system.** All project data will be synthetic. The design and implementation are my own work; external references will be credited in this repository.
+**This is a working prototype, not a production-ready system.** All project data will be synthetic. This is a solo portfolio project with AI assistance for parts of the implementation, testing and documentation; external references are credited in this repository.
 
 ## Week 3 demo
 
@@ -49,9 +49,9 @@ Microsoft’s Cloud Adoption Framework and Well-Architected Framework will infor
 
 ## Infrastructure and CI/CD
 
-Terraform will define the Azure network, AKS, and ACR.
+[Week 5](docs/week-5.md) defines the Azure network, AKS, and ACR in [Terraform](infrastructure/terraform/README.md), including two registry profiles and offline mock-plan checks. No new Azure infrastructure is deployed under the current zero-additional-spend constraint.
 
-GitHub Actions is planned to run checks and create Terraform plans for pull requests. Infrastructure changes will be applied only after approval. Helm will be used to package and deploy the application to AKS.
+GitHub Actions runs credential-free Terraform validation on pull requests. Live Terraform plans and deployment automation are planned for a separately approved budget and secure state backend. Infrastructure changes will be applied only after approval. Helm will be used to package and deploy the application to AKS.
 
 ## Failure testing and AI-assisted review
 
@@ -141,4 +141,8 @@ and isolated demo from the repository root:
 
 ## Week 4 — SQL concurrency comparison
 
-The isolated [SQL reservation lab](week4/README.md) compares atomic, optimistic and pessimistic reservations. See the [experiment design and evidence](docs/week-4.md) and [ADR 0005](docs/adr/0005-sql-concurrency.md). The Week 3 local demo remains unchanged. Azure SQL deployment and validation are still pending.
+The isolated [SQL reservation lab](week4/README.md) compares atomic, optimistic and pessimistic reservations. See the [experiment design and evidence](docs/week-4.md) and [ADR 0005](docs/adr/0005-sql-concurrency.md). The Week 3 local demo remains unchanged. The lab was also validated on live Azure SQL Database (27 batches and 11 passing tests); application integration remains open.
+
+## Week 5 — Terraform infrastructure foundation
+
+See the [Week 5 report](docs/week-5.md), [target topology](docs/architecture/week-5-foundation.md), [ADR 0006](docs/adr/0006-terraform-foundation.md), and [Terraform module and runbook](infrastructure/terraform/README.md). This is an offline-validated infrastructure design, not a live AKS/ACR deployment.

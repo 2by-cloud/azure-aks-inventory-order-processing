@@ -1,0 +1,49 @@
+name: Week 5 Terraform offline validation
+
+on:
+  pull_request:
+    paths:
+      - 'infrastructure/terraform/**'
+      - '.github/workflows/week5-terraform.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'infrastructure/terraform/**'
+      - '.github/workflows/week5-terraform.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: week5-terraform-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  offline-validation:
+    # Standard public-repository runners do not incur compute charges.
+    # Skip if the repository becomes private; no large runner or artifact storage.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: infrastructure/terraform
+    env:
+      TF_IN_AUTOMATION: 'true'
+      TF_INPUT: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: '1.14.4'
+          terraform_wrapper: false
+      - name: Format
+        run: terraform fmt -check -diff -recursive
+      - name: Download locked provider only
+        run: terraform init -backend=false -input=false -lockfile=readonly -no-color
+      - name: Validate provider schema
+        run: terraform validate -no-color
+      - name: Mock plan tests (no Azure credentials)
+        run: terraform test -no-color
