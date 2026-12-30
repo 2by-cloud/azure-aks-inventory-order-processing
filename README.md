@@ -145,4 +145,4 @@ The isolated [SQL reservation lab](week4/README.md) compares atomic, optimistic 
 
 ## Week 5 — Terraform infrastructure foundation
 
-See the [Week 5 report](docs/week-5.md), [target topology](docs/architecture/week-5-foundation.md), [ADR 0006](docs/adr/0006-terraform-foundation.md), and [Terraform module and runbook](infrastructure/terraform/README.md). This is an offline-validated infrastructure design, not a live AKS/ACR deployment.
+See the [Week 5 report](docs/week-5.md), [target topology](docs/architecture/week-5-foundation.md), [ADR 0006](docs/adr/0006-terraform-foundation.md), and [Terraform module and runbook](infrastructure/terraform/README.md). This infrastructure design uses offline validation, not a live AKS/ACR deployment.

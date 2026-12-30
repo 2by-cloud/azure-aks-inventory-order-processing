@@ -31,6 +31,10 @@ resource "azurerm_kubernetes_cluster" "lab" {
     user_assigned_identity_id = azurerm_user_assigned_identity.kubelet.id
   }
 
+  node_provisioning_profile {
+    mode = "Manual"
+  }
+
   # Small fixed system pool for a disposable non-production lab.
   # Workloads share it initially; production needs a separate user pool.
   default_node_pool {

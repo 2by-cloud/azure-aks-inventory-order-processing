@@ -4,7 +4,7 @@ This root module defines a dedicated **non-production** Azure landing area for t
 
 ## Safe validation (no Azure account needed)
 
-Terraform 1.14.4 and AzureRM 4.65.0 are used for repeatable tests. The provider lock file pins the selected provider and package checksums. On the Mac or a CI runner, from the repository root:
+Terraform 1.14.4 and AzureRM 5.14.0 are used for repeatable tests. The provider lock file pins the selected provider and package checksums. On the Mac or a CI runner, from the repository root:
 
 ```bash
 cd infrastructure/terraform
@@ -23,7 +23,7 @@ The test files use a mocked AzureRM provider with fictitious identifiers and onl
 - Separate project resource group, AKS-managed node resource group, and VNet. One node subnet and one reserved private-endpoint subnet.
 - Private AKS API with no public FQDN, no local Kubernetes accounts, no Run Command and no node public IPs. Entra RBAC, OIDC issuer and Workload Identity prerequisites are enabled.
 - Azure CNI Overlay with Cilium network policy enforcement. Workload NetworkPolicy manifests come in Week 6; the data plane alone does not isolate workloads.
-- AKS Free management tier, fixed two-node Ubuntu system pool (Standard_D4s_v5, 64 GiB managed OS disk per node). No separate workload pool yet; this is a lab trade-off, not the production recommendation.
+- AKS Free management tier, manual node provisioning with a fixed two-node Ubuntu system pool (Standard_D4s_v5, 64 GiB managed OS disk per node). No separate workload pool yet; this is a lab trade-off, not the production recommendation.
 - Basic ACR by default: public authenticated endpoint, admin disabled. Optional Premium ACR profile disables public access and creates a private endpoint, private DNS zone and link. Neither registry tier is free.
 - User-assigned identities: one for AKS control plane, one for kubelet. ACR pull is scoped to the registry and assigned to kubelet, not the application service account.
 

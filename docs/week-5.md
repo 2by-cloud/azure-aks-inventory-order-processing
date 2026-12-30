@@ -43,8 +43,9 @@ The above is a component inventory, not a quote or final cost report. A deployme
 
 ## Validation
 
-- Local formatting, static CIDR containment/non-overlap checks and provider initialization passed with Terraform 1.14.4 and AzureRM 4.65.0. The execution sandbox prevents the provider from opening its local IPC socket, so schema and mocked plan checks are delegated to the standard GitHub-hosted runner.
-- Tests: rejected default billable plan, rejected invalid name, verified Basic profile, verified Premium private profile. Tests use synthetic IDs and plan only. No Azure credentials are provided.
+- Local formatting, static CIDR containment/non-overlap checks and provider initialization passed with Terraform 1.14.4 and AzureRM 5.14.0. The execution sandbox prevents the provider from opening its local IPC socket, so schema and mocked plan checks are delegated to the standard GitHub-hosted runner.
+- The [initial CI run](https://github.com/2by-cloud/azure-aks-inventory-order-processing/actions/runs/52787172753) passed formatting and initialization but rejected the ACR role assignment mode argument in AzureRM 4.65.0. The provider was updated to 5.14.0 (signed Linux and Apple Silicon locks), which supports explicit registry RBAC mode, and AKS manual node provisioning was explicitly configured. See [PR 8 checks](https://github.com/2by-cloud/azure-aks-inventory-order-processing/pull/8/checks) for the corrected revision's results.
+- Mocked test cases: reject the default billable plan, reject an invalid name, verify the Basic profile, and verify the Premium private profile. Tests use synthetic IDs and plan only. No Azure credentials are provided.
 - Live Azure plan, apply, actual AKS cluster and image pull, DNS/network reachability, quota, RBAC propagation and runtime policy behavior are **not** validated.
 
 ## References

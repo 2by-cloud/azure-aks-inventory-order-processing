@@ -93,7 +93,7 @@ run "basic_profile" {
   }
 
   assert {
-    condition     = azurerm_kubernetes_cluster.lab.sku_tier == "Free" && azurerm_kubernetes_cluster.lab.default_node_pool[0].node_count == 2 && !azurerm_kubernetes_cluster.lab.default_node_pool[0].auto_scaling_enabled
+    condition     = azurerm_kubernetes_cluster.lab.sku_tier == "Free" && azurerm_kubernetes_cluster.lab.node_provisioning_profile[0].mode == "Manual" && azurerm_kubernetes_cluster.lab.default_node_pool[0].node_count == 2 && !azurerm_kubernetes_cluster.lab.default_node_pool[0].auto_scaling_enabled
     error_message = "The lab must use the fixed two-node Free management tier."
   }
 
@@ -118,7 +118,7 @@ run "basic_profile" {
   }
 
   assert {
-    condition     = azurerm_container_registry.lab.sku == "Basic" && !azurerm_container_registry.lab.admin_enabled && azurerm_container_registry.lab.public_network_access_enabled && length(azurerm_private_endpoint.registry) == 0
+    condition     = azurerm_container_registry.lab.sku == "Basic" && azurerm_container_registry.lab.role_assignment_mode == "LegacyRegistryPermissions" && !azurerm_container_registry.lab.admin_enabled && azurerm_container_registry.lab.public_network_access_enabled && length(azurerm_private_endpoint.registry) == 0
     error_message = "Basic profile uses authenticated public ACR without the admin account or Private Link."
   }
 
@@ -142,7 +142,7 @@ run "private_registry_profile" {
   }
 
   assert {
-    condition     = azurerm_container_registry.lab.sku == "Premium" && !azurerm_container_registry.lab.public_network_access_enabled && !azurerm_container_registry.lab.admin_enabled
+    condition     = azurerm_container_registry.lab.sku == "Premium" && azurerm_container_registry.lab.role_assignment_mode == "LegacyRegistryPermissions" && !azurerm_container_registry.lab.public_network_access_enabled && !azurerm_container_registry.lab.admin_enabled
     error_message = "Private registry profile must use Premium SKU, disable public access and disable admin."
   }
 
